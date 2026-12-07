@@ -1,0 +1,35 @@
+{
+  "name": "routeripguide/gateway-directory",
+  "description": "Zero-dependency PHP 8 library for RFC 1918 private gateway IP classification, DHCP pool boundary calculation, and IPv4 CIDR arithmetic.",
+  "type": "library",
+  "keywords": [
+    "router",
+    "gateway",
+    "rfc1918",
+    "subnet",
+    "cidr",
+    "ipv4",
+    "networking",
+    "dhcp"
+  ],
+  "homepage": "https://routeripguide.com/",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Router IP Guide",
+      "email": "support@routeripguide.com"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/routeripguide/php-router-gateway-directory/issues",
+    "source": "https://github.com/routeripguide/php-router-gateway-directory"
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "RouterIpGuide\\GatewayDirectory\\": "src/"
+    }
+  }
+}
